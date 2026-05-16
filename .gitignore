@@ -1,0 +1,21 @@
+# Python compiler files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environment files
+.env
+.venv/
+env/
+venv/
+ENV/
+miniconda3/
+
+# Local Docker Database Volumes (CRITICAL: Keeps gigabytes of binary data off GitHub)
+volumes/
+
+# Operating System files
+.DS_Store
+Thumbs.db
